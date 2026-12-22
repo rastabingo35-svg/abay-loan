@@ -15,7 +15,7 @@
       color: #e8eef5;
     }
 
-    /* ============ TOP HEADER ============ */
+    /* TOP BAR */
     .top-bar {
       background: #071018;
       border-bottom: 1px solid rgba(255,255,255,0.08);
@@ -35,7 +35,7 @@
       align-items: center;
       gap: 8px;
     }
-    .top-bar .conn-status {
+    .conn-status {
       display: flex;
       align-items: center;
       gap: 8px;
@@ -44,9 +44,7 @@
       color: #9aa0a6;
     }
     .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
+      width: 9px; height: 9px; border-radius: 50%;
       background: #f9d423;
       animation: blink 1.2s infinite;
     }
@@ -55,18 +53,15 @@
     @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
 
     .refresh-btn {
-      background: #064e6b;
-      color: #fff;
-      border: none;
-      border-radius: 10px;
+      background: #064e6b; color: #fff;
+      border: none; border-radius: 10px;
       padding: 9px 16px;
-      font-size: 0.8rem;
-      font-weight: 700;
+      font-size: 0.8rem; font-weight: 700;
       cursor: pointer;
     }
     .refresh-btn:active { background: #043a50; }
 
-    /* ============ SUMMARY STRIP ============ */
+    /* SUMMARY STRIP */
     .summary-strip {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -82,60 +77,43 @@
       padding: 12px 14px;
     }
     .summary-tile .num {
-      font-size: 1.45rem;
-      font-weight: 900;
-      color: #fff;
-      line-height: 1.1;
+      font-size: 1.45rem; font-weight: 900; color: #fff; line-height: 1.1;
     }
     .summary-tile .lbl {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: #8a95a3;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-top: 4px;
+      font-size: 0.68rem; font-weight: 700; color: #8a95a3;
+      text-transform: uppercase; letter-spacing: 0.8px; margin-top: 4px;
     }
-    .summary-tile .num.green { color: #00c462; }
-    .summary-tile .num.yellow { color: #f9d423; }
-    .summary-tile .num.red { color: #ff6b6b; }
-    .summary-tile .num.blue { color: #8ab4f8; }
+    .num.green { color: #00c462; }
+    .num.yellow { color: #f9d423; }
+    .num.red { color: #ff6b6b; }
+    .num.blue { color: #8ab4f8; }
 
-    /* ============ MAIN ============ */
+    /* MAIN */
     .main-wrap {
       padding: 18px 20px 40px;
       max-width: 1400px;
       margin: 0 auto;
     }
-
     .section-title {
-      font-size: 0.82rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #8a95a3;
-      margin: 0 0 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      font-size: 0.82rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 1px;
+      color: #8a95a3; margin: 0 0 12px;
+      display: flex; align-items: center; justify-content: space-between;
     }
-
     .empty-state {
-      text-align: center;
-      padding: 50px 20px;
-      color: #8a95a3;
-      font-size: 0.9rem;
+      text-align: center; padding: 50px 20px;
+      color: #8a95a3; font-size: 0.9rem;
       background: rgba(255,255,255,0.02);
       border: 1px dashed rgba(255,255,255,0.1);
       border-radius: 16px;
     }
 
-    /* ============ USER CARDS ============ */
+    /* USER CARDS */
     .users-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
       gap: 14px;
     }
-
     .user-card {
       background: linear-gradient(160deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
       border: 1px solid rgba(255,255,255,0.1);
@@ -149,225 +127,134 @@
       border-color: rgba(0, 196, 98, 0.45);
       box-shadow: 0 0 0 1px rgba(0, 196, 98, 0.12), 0 10px 30px rgba(0,0,0,0.35);
     }
-    .user-card.stale {
-      border-color: rgba(249, 212, 35, 0.35);
-    }
-    .user-card.old {
-      border-color: rgba(217, 48, 37, 0.4);
-      opacity: 0.75;
-    }
+    .user-card.stale { border-color: rgba(249, 212, 35, 0.35); }
+    .user-card.old { border-color: rgba(217, 48, 37, 0.4); opacity: 0.75; }
+    .user-card.noloc { border-color: rgba(138, 180, 248, 0.4); }
 
-    /* card header */
     .card-head {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 10px; margin-bottom: 12px;
     }
     .session-id {
       font-family: 'SF Mono', 'Fira Code', monospace;
-      font-size: 0.78rem;
-      color: #8ab4f8;
-      font-weight: 700;
+      font-size: 0.78rem; color: #8ab4f8; font-weight: 700;
       word-break: break-all;
     }
     .status-badge {
-      font-size: 0.65rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      padding: 5px 11px;
-      border-radius: 999px;
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
+      font-size: 0.65rem; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.6px;
+      padding: 5px 11px; border-radius: 999px;
+      flex-shrink: 0; display: inline-flex; align-items: center; gap: 5px;
     }
     .status-badge.live {
-      background: rgba(0, 196, 98, 0.15);
-      color: #00e070;
+      background: rgba(0, 196, 98, 0.15); color: #00e070;
       border: 1px solid rgba(0, 196, 98, 0.45);
     }
     .status-badge.stale {
-      background: rgba(249, 212, 35, 0.14);
-      color: #f9d423;
+      background: rgba(249, 212, 35, 0.14); color: #f9d423;
       border: 1px solid rgba(249, 212, 35, 0.4);
     }
     .status-badge.old {
-      background: rgba(217, 48, 37, 0.14);
-      color: #ff6b6b;
+      background: rgba(217, 48, 37, 0.14); color: #ff6b6b;
       border: 1px solid rgba(217, 48, 37, 0.45);
     }
     .status-badge.noloc {
-      background: rgba(138, 180, 248, 0.14);
-      color: #8ab4f8;
+      background: rgba(138, 180, 248, 0.14); color: #8ab4f8;
       border: 1px solid rgba(138, 180, 248, 0.4);
     }
 
-    /* Situation explanation box */
     .situation-box {
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 12px;
-      font-size: 0.78rem;
-      line-height: 1.5;
-      font-weight: 600;
+      border-radius: 12px; padding: 10px 12px; margin-bottom: 12px;
+      font-size: 0.78rem; line-height: 1.5; font-weight: 600;
     }
     .situation-box.live {
       background: rgba(0, 196, 98, 0.09);
-      border: 1px solid rgba(0, 196, 98, 0.25);
-      color: #b6f2d1;
+      border: 1px solid rgba(0, 196, 98, 0.25); color: #b6f2d1;
     }
     .situation-box.stale {
       background: rgba(249, 212, 35, 0.09);
-      border: 1px solid rgba(249, 212, 35, 0.25);
-      color: #fbe88a;
+      border: 1px solid rgba(249, 212, 35, 0.25); color: #fbe88a;
     }
     .situation-box.old {
       background: rgba(217, 48, 37, 0.09);
-      border: 1px solid rgba(217, 48, 37, 0.3);
-      color: #ffb4ae;
+      border: 1px solid rgba(217, 48, 37, 0.3); color: #ffb4ae;
     }
     .situation-box.noloc {
       background: rgba(138, 180, 248, 0.09);
-      border: 1px solid rgba(138, 180, 248, 0.25);
-      color: #c4dcff;
+      border: 1px solid rgba(138, 180, 248, 0.25); color: #c4dcff;
     }
     .situation-box strong { color: #fff; }
 
-    /* info rows */
     .info-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 7px 12px;
-      margin-bottom: 12px;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 7px 12px; margin-bottom: 12px;
     }
     .info-item {
       background: rgba(255,255,255,0.035);
       border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 10px;
-      padding: 8px 10px;
-      min-width: 0;
+      border-radius: 10px; padding: 8px 10px; min-width: 0;
     }
     .info-item.full { grid-column: 1 / -1; }
     .info-item .k {
-      font-size: 0.62rem;
-      font-weight: 800;
-      color: #8a95a3;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 2px;
+      font-size: 0.62rem; font-weight: 800; color: #8a95a3;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 2px;
     }
     .info-item .v {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #eef4fa;
-      word-break: break-word;
+      font-size: 0.82rem; font-weight: 700; color: #eef4fa; word-break: break-word;
     }
     .info-item .v.mono {
-      font-family: 'SF Mono', 'Fira Code', monospace;
-      font-size: 0.78rem;
+      font-family: 'SF Mono', 'Fira Code', monospace; font-size: 0.78rem;
     }
-    .info-item .v.green { color: #00e070; }
-    .info-item .v.yellow { color: #f9d423; }
-    .info-item .v.blue { color: #8ab4f8; }
 
-    /* location timing box */
     .loc-time-box {
       background: rgba(138, 180, 248, 0.07);
       border: 1px solid rgba(138, 180, 248, 0.25);
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 12px;
+      border-radius: 12px; padding: 10px 12px; margin-bottom: 12px;
     }
     .loc-time-box .title {
-      font-size: 0.65rem;
-      font-weight: 800;
-      color: #8ab4f8;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
+      font-size: 0.65rem; font-weight: 800; color: #8ab4f8;
+      text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;
+      display: flex; align-items: center; gap: 6px;
     }
     .loc-time-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.78rem;
-      margin: 4px 0;
-      gap: 10px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.78rem; margin: 4px 0; gap: 10px;
     }
     .loc-time-row .k { color: #8a95a3; font-weight: 600; }
     .loc-time-row .v {
-      color: #eef4fa;
-      font-weight: 700;
-      font-family: 'SF Mono', monospace;
-      text-align: right;
+      color: #eef4fa; font-weight: 700;
+      font-family: 'SF Mono', monospace; text-align: right;
     }
 
-    /* Coordinates box */
     .coords-box {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      background: rgba(6, 78, 107, 0.25);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; background: rgba(6, 78, 107, 0.25);
       border: 1px solid rgba(6, 78, 107, 0.6);
-      border-radius: 10px;
-      padding: 9px 12px;
-      margin-bottom: 10px;
+      border-radius: 10px; padding: 9px 12px; margin-bottom: 10px;
     }
     .coords-box .coords {
-      font-family: 'SF Mono', monospace;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #fff;
-      word-break: break-all;
+      font-family: 'SF Mono', monospace; font-size: 0.82rem;
+      font-weight: 700; color: #fff; word-break: break-all;
     }
     .copy-btn {
-      background: #064e6b;
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 6px 11px;
-      font-size: 0.7rem;
-      font-weight: 700;
-      cursor: pointer;
-      flex-shrink: 0;
+      background: #064e6b; color: #fff; border: none;
+      border-radius: 8px; padding: 6px 11px;
+      font-size: 0.7rem; font-weight: 700; cursor: pointer; flex-shrink: 0;
     }
     .copy-btn:active { background: #043a50; }
     .copy-btn.copied { background: #00a651; }
 
-    /* Actions */
-    .card-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .action-btn {
-      flex: 1;
-      min-width: 120px;
-      height: 38px;
-      border-radius: 10px;
-      border: 1px solid rgba(255,255,255,0.14);
-      background: rgba(255,255,255,0.05);
-      color: #cfd9e4;
-      font-size: 0.75rem;
-      font-weight: 700;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
+      flex: 1; min-width: 120px; height: 38px;
+      border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.05); color: #cfd9e4;
+      font-size: 0.75rem; font-weight: 700; cursor: pointer;
+      text-decoration: none; display: inline-flex;
+      align-items: center; justify-content: center; gap: 6px;
     }
     .action-btn.primary {
-      background: #064e6b;
-      border-color: #064e6b;
-      color: #fff;
+      background: #064e6b; border-color: #064e6b; color: #fff;
     }
     .action-btn:active { transform: scale(0.97); }
 
@@ -381,7 +268,6 @@
 </head>
 <body>
 
-  <!-- TOP BAR -->
   <div class="top-bar">
     <h1>📋 Abay Loan Verification Dashboard</h1>
     <div style="display:flex; align-items:center; gap:10px;">
@@ -393,7 +279,6 @@
     </div>
   </div>
 
-  <!-- SUMMARY -->
   <div class="summary-strip">
     <div class="summary-tile">
       <div class="num blue" id="statTotal">0</div>
@@ -434,25 +319,25 @@
     (function () {
       'use strict';
 
-      const usersGrid = document.getElementById('usersGrid');
-      const connDot = document.getElementById('connDot');
-      const connText = document.getElementById('connText');
-      const statTotal = document.getElementById('statTotal');
-      const statLive = document.getElementById('statLive');
-      const statStale = document.getElementById('statStale');
-      const statOld = document.getElementById('statOld');
-      const statNoLoc = document.getElementById('statNoLoc');
-      const lastUpdate = document.getElementById('lastUpdate');
-      const refreshBtn = document.getElementById('refreshBtn');
+      const usersGrid   = document.getElementById('usersGrid');
+      const connDot     = document.getElementById('connDot');
+      const connText    = document.getElementById('connText');
+      const statTotal   = document.getElementById('statTotal');
+      const statLive    = document.getElementById('statLive');
+      const statStale   = document.getElementById('statStale');
+      const statOld     = document.getElementById('statOld');
+      const statNoLoc   = document.getElementById('statNoLoc');
+      const lastUpdate  = document.getElementById('lastUpdate');
+      const refreshBtn  = document.getElementById('refreshBtn');
 
       const users = {}; // sessionId -> user object
-      let connected = false;
 
-      // Classification by age of lastSeen
+      // Classification of user situation
       function classify(u) {
+        const hasLoc = typeof u.latitude === 'number' && typeof u.longitude === 'number';
+        if (!hasLoc) return 'noloc';
         const last = u.lastSeen ? new Date(u.lastSeen).getTime() : 0;
         const age = Date.now() - last;
-        if (!u.latitude || !u.longitude) return 'noloc';
         if (age < 30000) return 'live';
         if (age < 5 * 60 * 1000) return 'stale';
         return 'old';
@@ -494,30 +379,29 @@
       function situationText(u, cls) {
         const ageTxt = timeAgo(u.lastSeen);
         if (cls === 'noloc') {
-          return `<strong>Situation:</strong> User registered but has <strong>not shared location yet</strong>. ` +
-                 `Account/phone info received at <strong>${formatDateTime(u.lastSeen)}</strong>. ` +
-                 `Ask the user to allow location permission.`;
+          return `<strong>Situation:</strong> User submitted loan details but has <strong>not shared location yet</strong>. ` +
+                 `Profile received <strong>${formatDateTime(u.lastSeen)}</strong>. ` +
+                 `Location permission is still pending or was not granted.`;
         }
         if (cls === 'live') {
           return `<strong>Situation:</strong> <strong>Live tracking active</strong>. ` +
-                 `Location was found <strong>${ageTxt}</strong> and is being updated continuously. ` +
+                 `Location was found <strong>${ageTxt}</strong> and is updating continuously. ` +
                  `User is currently on the verification page.`;
         }
         if (cls === 'stale') {
           return `<strong>Situation:</strong> <strong>Location is getting stale</strong>. ` +
                  `Last location was found <strong>${ageTxt}</strong>. ` +
-                 `User may have switched apps or locked the phone. Tracking may resume if they reopen the page.`;
+                 `User may have switched apps or locked their phone. Tracking will resume if they reopen the page.`;
         }
         return `<strong>Situation:</strong> <strong>Tracking stopped / user left</strong>. ` +
                `Last location was found <strong>${ageTxt}</strong> (${formatDateTime(u.lastSeen)}). ` +
-               `The user likely closed Chrome, cleared data, or swiped the app from recents.`;
+               `They likely closed Chrome, cleared data, or swiped the app from recents.`;
       }
 
       function render() {
         const entries = Object.entries(users)
           .sort((a, b) => new Date(b[1].lastSeen).getTime() - new Date(a[1].lastSeen).getTime());
 
-        // Stats
         let live = 0, stale = 0, old = 0, noloc = 0;
         entries.forEach(([, u]) => {
           const c = classify(u);
@@ -527,9 +411,9 @@
           else noloc++;
         });
         statTotal.textContent = entries.length;
-        statLive.textContent = live;
+        statLive.textContent  = live;
         statStale.textContent = stale;
-        statOld.textContent = old;
+        statOld.textContent   = old;
         statNoLoc.textContent = noloc;
         lastUpdate.textContent = 'Updated ' + new Date().toLocaleTimeString();
 
@@ -549,7 +433,7 @@
             noloc: '○ NO LOCATION'
           }[cls];
 
-          const hasLoc = u.latitude && u.longitude;
+          const hasLoc = typeof u.latitude === 'number' && typeof u.longitude === 'number';
           const coordsText = hasLoc
             ? `${Number(u.latitude).toFixed(6)}, ${Number(u.longitude).toFixed(6)}`
             : '—';
@@ -585,7 +469,7 @@
               </div>
               <div class="info-item">
                 <div class="k">Account Number</div>
-                <div class="v mono">${u.phone || u.accountNo || '—'}</div>
+                <div class="v mono">${u.accountNo || u.phone || '—'}</div>
               </div>
               <div class="info-item">
                 <div class="k">Branch</div>
@@ -638,7 +522,7 @@
             </div>
 
             <div class="coords-box">
-              <div class="coords" id="coords-${sid}">${coordsText}</div>
+              <div class="coords">${coordsText}</div>
               ${hasLoc ? `<button class="copy-btn" data-coords="${coordsText}" type="button">Copy</button>` : ''}
             </div>
 
@@ -651,11 +535,10 @@
           usersGrid.appendChild(card);
         });
 
-        // Wire copy buttons
+        // Copy buttons
         usersGrid.querySelectorAll('.copy-btn').forEach(btn => {
           btn.addEventListener('click', () => {
-            const txt = btn.dataset.coords;
-            navigator.clipboard.writeText(txt).then(() => {
+            navigator.clipboard.writeText(btn.dataset.coords).then(() => {
               btn.textContent = 'Copied ✓';
               btn.classList.add('copied');
               setTimeout(() => {
@@ -676,15 +559,13 @@
         });
       }
 
-      // Re-render every 2 seconds so "time ago" and stats stay fresh
       setInterval(render, 2000);
 
-      // SSE connection
+      // SSE connect
       function connect() {
         const es = new EventSource('/api/stream');
 
         es.onopen = () => {
-          connected = true;
           connDot.className = 'dot live';
           connText.textContent = 'Connected · Live feed';
         };
@@ -694,7 +575,6 @@
             const msg = JSON.parse(event.data);
             const sid = msg.sessionId;
             if (!sid) return;
-
             if (!users[sid]) users[sid] = { sessionId: sid };
             Object.assign(users[sid], msg);
             render();
@@ -704,7 +584,6 @@
         };
 
         es.onerror = () => {
-          connected = false;
           connDot.className = 'dot offline';
           connText.textContent = 'Disconnected · reconnecting…';
           es.close();
@@ -721,9 +600,7 @@
             Object.assign(users[u.sessionId], u);
           });
           render();
-        } catch (e) {
-          console.error(e);
-        }
+        } catch (e) { console.error(e); }
       });
 
       connect();
