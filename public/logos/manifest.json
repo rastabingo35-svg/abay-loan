@@ -1,0 +1,25 @@
+{
+  "name": "ዓባይ ባንክ የብድር ማረጋገጫ",
+  "short_name": "Abay Loan",
+  "description": "Abay Bank loan verification",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef5f8",
+  "theme_color": "#064e6b",
+  "icons": [
+    {
+      "src": "/logos/abay-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logos/abay-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ዓባይ ባንክ የብድር ማረጋገጫ",
+  "short_name": "Abay Loan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef5f8",
+  "theme_color": "#064e6b",
+  "orientation": "portrait"
+}
